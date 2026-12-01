@@ -10,7 +10,7 @@ Advent of Code is a collection of programming puzzles released each December. Th
 
 | Day | Part One | Part Two |
 | --- | :---: | :---: |
-| 01 | - | - |
+| 01 | ✓ | - |
 | 02 | - | - |
 | 03 | - | - |
 | 04 | - | - |
@@ -57,7 +57,9 @@ The structure and programming language(s) used may evolve throughout the event.
 
 ## Running Solution
 
-From root repo Aoc-2026, run python Day1/submission.py
+Run the following two lines
+cd /Aoc-2026/ 
+python Day1/submission.py
 
 ## Author
 
