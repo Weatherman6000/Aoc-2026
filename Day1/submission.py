@@ -11,11 +11,8 @@ def findThreeMostImportant (L : list[int]) -> int:
         supplies[c] = supplies.get(c, 0) + 1
     if len(supplies) < 3: return None
     mostFreqSupplies = supplies.items()
-    mostFreqSupplies = sorted(mostFreqSupplies, key = lambda x : x[1], reverse = True)
-    (first1, first2) = mostFreqSupplies[0] 
-    (second1, second2) = mostFreqSupplies[1] 
-    (third1, third2) = mostFreqSupplies[2] 
-    return first1 * second1 * third1
+    mostFreqSupplies = sorted(mostFreqSupplies, key = lambda x : x[1], reverse = True) 
+    return mostFreqSupplies[0][0] * mostFreqSupplies[1][0] * mostFreqSupplies[2][0]
 
 def findThreeLeastImportant(L: list[int]) -> int: 
     things = {} 
