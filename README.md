@@ -11,7 +11,7 @@ Advent of Code is a collection of programming puzzles released each December. Th
 | Day | Part One | Part Two |
 | --- | :---: | :---: |
 | 01 | ✓ | ✓ |
-| 02 | - | - |
+| 02 | ✓ | ✓ |
 | 03 | - | - |
 | 04 | - | - |
 | 05 | - | - |
