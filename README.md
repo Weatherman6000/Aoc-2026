@@ -22,19 +22,6 @@ Advent of Code is a collection of programming puzzles released each December. Th
 | 10 | - | - |
 | 11 | - | - |
 | 12 | - | - |
-| 13 | - | - |
-| 14 | - | - |
-| 15 | - | - |
-| 16 | - | - |
-| 17 | - | - |
-| 18 | - | - |
-| 19 | - | - |
-| 20 | - | - |
-| 21 | - | - |
-| 22 | - | - |
-| 23 | - | - |
-| 24 | - | - |
-| 25 | - | - |
 
 Legend: `-` not started, `*` completed.
 
@@ -42,8 +29,8 @@ Legend: `-` not started, `*` completed.
 
 ```text
 .
-├── day-01/
-├── day-02/
+├── Day1/
+├── Day2/
 ...
 └── README.md
 ```
@@ -59,7 +46,7 @@ The structure and programming language(s) used may evolve throughout the event.
 
 Run the following two lines
 cd /Aoc-2026/ 
-python Day1/submission.py
+python Day1/day1submission.py
 
 ## Author
 
