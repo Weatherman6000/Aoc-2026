@@ -1,12 +1,12 @@
-# Advent of Code 2026
+# ☃︎🎅 Advent of Code 2026 ❄️🎁
 
 My solutions for the [Advent of Code 2026](https://adventofcode.com/2026) challenges.
 
-## About
+## About 🎄🦌🦌
 
 Advent of Code is a collection of programming puzzles released each December. This repository contains my problem-solving attempts, with a separate solution for each day.
 
-## Progress
+## Progress 🎄❄️☃️🎁🦌
 
 | Day | Part One | Part Two |
 | --- | :---: | :---: |
@@ -25,7 +25,7 @@ Advent of Code is a collection of programming puzzles released each December. Th
 
 Legend: `-` not started, `*` completed.
 
-## Repository Structure
+## Repository Structure 
 
 ```text
 .
